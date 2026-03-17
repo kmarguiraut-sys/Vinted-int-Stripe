@@ -1,6 +1,7 @@
 import "./Offer.css";
 import { useParams } from "react-router-dom";
 import { useState, useEffect } from "react";
+import { Link } from "react-router-dom";
 import axios from "axios";
 
 const Offer = () => {
@@ -54,8 +55,9 @@ const Offer = () => {
                   );
                 })}
               </div>
-
-              <button>Acheter</button>
+              <Link to="/payment" state={{ title: "Toto", price: "12" }}>
+                <button>Acheter</button>
+              </Link>
             </aside>
           </section>
         )}
